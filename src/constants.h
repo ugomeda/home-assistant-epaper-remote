@@ -28,7 +28,16 @@ constexpr uint32_t HASS_TASK_SEND_DELAY_MS = 500;
 constexpr uint32_t HASS_IGNORE_UPDATE_DELAY_MS = 1000;
 
 // Other constants
-constexpr size_t MAX_ENTITIES = 8;
+constexpr size_t MAX_ENTITIES = 16;
 constexpr size_t MAX_WIDGETS_PER_SCREEN = 8;
+constexpr size_t MAX_PAGES = 20;
 constexpr uint32_t TOUCH_RELEASE_TIMEOUT_MS = 50;
 constexpr uint32_t DISPLAY_FULL_REDRAW_TIMEOUT_MS = 5000;
+
+// Navigation bar constants
+constexpr uint16_t NAV_BAR_HEIGHT = 60;
+constexpr uint16_t NAV_BUTTON_SIZE = 50;
+constexpr uint16_t PAGE_DOT_RADIUS = 8;
+constexpr uint16_t PAGE_DOT_SPACING = 30;
+constexpr uint16_t TAB_UNDERLINE_THICKNESS = 3;
+constexpr uint16_t TAB_PADDING = 20;
